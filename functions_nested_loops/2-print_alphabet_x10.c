@@ -12,7 +12,7 @@ void print_alphabet_x10(void)
 	int i;
 
 	i = 0;
-	while (i <=9)
+	while (i <= 9)
 	{
 	c = 'a';
 	while (c <= 'z')
