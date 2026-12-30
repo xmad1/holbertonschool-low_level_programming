@@ -1,3 +1,5 @@
+#include <stdio.h>
+
 int sum_to_n(int n)
 {
     int i;
