@@ -21,6 +21,13 @@ int main(void){
 			scanf("%d", &B);
 			result = A+B;
 			printf("Result: %d\n",result);
+		}else if(choice == 2){
+			printf("A: ");
+			scanf("%d", &A);
+			printf("B: ");
+			scanf("%d", &B);
+			result = A - B;
+			printf("Result: %d\n",result);
 		}
 		if (choice < 0 ||  choice > 4){
 		printf("Invalid choice\n");
